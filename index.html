@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madin Hidayatullah - Tukum Kidul</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <img src="logotpq.png" alt="Logo Madin Hidayatullah" class="logo">
+                <h1>Madin Hidayatullah</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="about.html">Profil</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+    <div class="slideshow-container">
+        <div class="slide fade" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('foto1.jpg');"></div>
+        <div class="slide fade" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('foto2.jpg');"></div>
+        <div class="slide fade" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('foto3.jpg');"></div>
+    </div>
+
+    <div class="hero-content">
+        <h2>Mewujudkan Santri Berakhlak Mulia</h2>
+        <p>Taman Pendidikan Quran & Madrasah Diniyah Hidayatullah Tukum Kidul</p>
+        <a href="about.html" class="btn">Pelajari Selengkapnya</a>
+    </div>
+</section>
+
+    <section class="info-singkat">
+        <div class="card">
+            <h3>Visi Kami</h3>
+            <p>"Mewujudkan santri yang berakhlak mulia, fasih membaca Al-Qur’an, dan memiliki dasar ilmu agama yang kuat."</p>
+        </div>
+        <div class="card">
+            <h3>Lokasi</h3>
+            <p>Dsn Tukum Kidul RT/RW 35/12, Desa Tukum, Kec. Tekung, Kab. Lumajang.</p>
+        </div>
+    </section>
+<section class="gallery-section">
+    <div class="container">
+        <h2 class="section-title">Galeri Kegiatan</h2>
+        <p class="section-subtitle">Dokumentasi kegiatan Santri TPQ-Madin Hidayatullah.</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="kegiatan1.jpg" alt="Kegiatan Hari Santri Nasional">
+                <div class="overlay">Hari Santri Nasional </div>
+            </div>
+            <div class="gallery-item">
+                <img src="kegiatan2.jpg" alt="Suasana Kelas">
+                <div class="overlay">Pembelajaran di Kelas</div>
+            </div>
+            <div class="gallery-item">
+                <img src="kegiatan3.jpg" alt="Rekreasi">
+                <div class="overlay">Tumpak Selo</div>
+            </div>
+            <div class="gallery-item">
+                <img src="kegiatan4.jpg" alt="Ustadza Mengajar">
+                <div class="overlay">Pembinaan Oleh Ustadza</div>
+            </div>
+            <div class="gallery-item">
+                <img src="kegiatan5.jpg" alt="Zarkasi">
+                <div class="overlay">Kegiatan Ziarah dan Rekreasi</div>
+            </div>
+            <div class="gallery-item">
+                <img src="kegiatan6.jpg" alt="Zarkasi">
+                <div class="overlay">Kegiatan Pembelajaran di Kelas</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer>
+        <p>&copy; 2025 Madrasah Diniyah Hidayatullah<br> All Rights Reserved.</p>
+    </footer>
+</body>
+ <script>
+    let slideIndex = 0;
+    showSlides();
+    function showSlides() {
+        let i;
+        let slides = document.getElementsByClassName("slide");
+        for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";  
+        }
+        slideIndex++;
+        if (slideIndex > slides.length) {slideIndex = 1}    
+        slides[slideIndex-1].style.display = "block";  
+        setTimeout(showSlides, 4000); // Gambar berganti setiap 4 detik
+    }
+    </script>
+</html>
